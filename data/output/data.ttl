@@ -59,6 +59,9 @@
 @prefix has_part: <http://purl.obolibrary.org/obo/BFO_0000051> . 
 @prefix causally_influences: <http://purl.obolibrary.org/obo/RO_0002566> .
 @prefix located_in: <http://purl.obolibrary.org/obo/RO_0001025> .
+@prefix data_extraction: <https://bzk.fiz-karlsruhe.de/ontology/BZK_0010131> .
+@prefix has_input: <http://purl.obolibrary.org/obo/RO_0002233> .
+@prefix output_of: <http://purl.obolibrary.org/obo/RO_0002353> .
 
 ## we need these assertions, otherwise Protege/Owlapi inferring them as annotation properties
 has_role: a owl:ObjectProperty .
@@ -76,6 +79,8 @@ causally_influenced_by: a owl:ObjectProperty .
 causally_influences: a owl:ObjectProperty .
 occurs_in: a owl:ObjectProperty .
 has_part: a owl:ObjectProperty .
+has_input: a owl:ObjectProperty .
+output_of: a owl:ObjectProperty .
 
 has_value: a owl:DatatypeProperty .
 
@@ -4282,6 +4287,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/349_place> has_label: "Regensburg, Königstr. 2/I" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/3_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/3_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/3_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/349_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/3_extraction> .
+
+
 #<http://bzk.fiz-karlsruhe.de/data/349_place_address_house> a house_number: .
 #<http://bzk.fiz-karlsruhe.de/data/349_place_address_house> has_value: "2/I" .
 #<http://bzk.fiz-karlsruhe.de/data/349_place_address> has_part: <http://bzk.fiz-karlsruhe.de/data/349_place_address_house> .
@@ -4306,6 +4316,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/350_place> has_label: "Dortmund" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/8_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/8_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/8_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/350_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/8_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/350_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/350_place_address_city> has_label: "Dortmund" .
 <http://bzk.fiz-karlsruhe.de/data/350_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/350_place_address_city> .
@@ -4323,6 +4338,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/351_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/351_place> .
 <http://bzk.fiz-karlsruhe.de/data/351_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/351_place> has_label: "Nürnberg, Nibelungenstrasse 8" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/8_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/8_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/8_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/351_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/8_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/351_place_address_house> a house_number: .
@@ -4348,6 +4368,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/352_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/352_place> .
 <http://bzk.fiz-karlsruhe.de/data/352_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/352_place> has_label: "Jöhlingen/Krs.Durlach/Baden." .
+
+
+<http://bzk.fiz-karlsruhe.de/data/18_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/18_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/18_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/352_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/18_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/352_place_address_city> a city: .
@@ -4377,6 +4402,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/353_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/353_place> .
 <http://bzk.fiz-karlsruhe.de/data/353_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/353_place> has_label: "8 Burlington Road, Manchester 20/England." .
+
+
+<http://bzk.fiz-karlsruhe.de/data/18_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/18_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/18_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/353_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/18_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/353_place_address_house> a house_number: .
@@ -4413,6 +4443,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/354_place> has_label: "Leer/Ostfriesland" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/23_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/23_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/23_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/354_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/23_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/354_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/354_place_address_city> has_label: "Leer" .
 <http://bzk.fiz-karlsruhe.de/data/354_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/354_place_address_city> .
@@ -4437,6 +4472,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/355_place> has_label: "Hannover" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/28_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/28_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/28_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/355_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/28_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/355_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/355_place_address_city> has_label: "Hannover" .
 <http://bzk.fiz-karlsruhe.de/data/355_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/355_place_address_city> .
@@ -4454,6 +4494,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/356_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/356_place> .
 <http://bzk.fiz-karlsruhe.de/data/356_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/356_place> has_label: "New York, USA, 220 West 98th Str." .
+
+
+<http://bzk.fiz-karlsruhe.de/data/28_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/28_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/28_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/356_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/28_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/356_place_address_house> a house_number: .
@@ -4485,6 +4530,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/357_place> has_label: "Berlin" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/33_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/33_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/33_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/357_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/33_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/357_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/357_place_address_city> has_label: "Berlin" .
 <http://bzk.fiz-karlsruhe.de/data/357_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/357_place_address_city> .
@@ -4502,6 +4552,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/358_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/358_place> .
 <http://bzk.fiz-karlsruhe.de/data/358_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/358_place> has_label: "Berlin-Lichterfelde-Ost, Berlinerstr.48a (Altersheim)" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/33_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/33_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/33_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/358_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/33_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/358_place_address_unit> a unit_number: .
@@ -4538,6 +4593,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/359_place> has_label: "Krefeld" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/38_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/38_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/38_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/359_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/38_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/359_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/359_place_address_city> has_label: "Krefeld" .
 <http://bzk.fiz-karlsruhe.de/data/359_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/359_place_address_city> .
@@ -4555,6 +4615,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/360_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/360_place> .
 <http://bzk.fiz-karlsruhe.de/data/360_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/360_place> has_label: "New York N.Y. USA, 210 West 70 Str. Apt. 301" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/38_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/38_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/38_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/360_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/38_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/360_place_address_unit> a unit_number: .
@@ -4596,6 +4661,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/361_place> has_label: "Nürschan, Bez.Mies/Böhmen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/42_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/42_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/42_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/361_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/42_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/361_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/361_place_address_city> has_label: "Nürschan" .
 <http://bzk.fiz-karlsruhe.de/data/361_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/361_place_address_city> .
@@ -4623,6 +4693,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/362_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/362_place> .
 <http://bzk.fiz-karlsruhe.de/data/362_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/362_place> has_label: "London N.W. 6, 72 Canfield Gardena" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/42_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/42_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/42_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/362_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/42_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/362_place_address_house> a house_number: .
@@ -4654,6 +4729,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/363_place> has_label: "Haspe-Hagen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/47_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/47_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/47_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/363_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/47_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/363_place_address_neighborhood> a neighborhood: .
 <http://bzk.fiz-karlsruhe.de/data/363_place_address_neighborhood> has_label: "Haspe" .
 <http://bzk.fiz-karlsruhe.de/data/363_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/363_place_address_neighborhood> .
@@ -4676,6 +4756,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/364_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/364_place> .
 <http://bzk.fiz-karlsruhe.de/data/364_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/364_place> has_label: "Handorf,St. Anna Heim,    Reg.Bez. Münster" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/47_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/47_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/47_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/364_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/47_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/364_place_address_street> a street_name: .
@@ -4702,6 +4787,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/365_place> has_label: "Erskurt/damals Rumaenien" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/52_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/52_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/52_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/365_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/52_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/365_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/365_place_address_city> has_label: "Erskurt" .
 <http://bzk.fiz-karlsruhe.de/data/365_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/365_place_address_city> .
@@ -4726,6 +4816,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/366_place> has_label: "Ffm." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/57_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/57_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/57_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/366_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/57_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/366_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/366_place_address_city> has_label: "Ffm." .
 <http://bzk.fiz-karlsruhe.de/data/366_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/366_place_address_city> .
@@ -4743,6 +4838,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/367_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/367_place> .
 <http://bzk.fiz-karlsruhe.de/data/367_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/367_place> has_label: "62-98 Saunders Street, Rego Park L.I.,New York, USA" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/57_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/57_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/57_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/367_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/57_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/367_place_address_house> a house_number: .
@@ -4780,6 +4880,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/368_place> has_label: "Uffenheim" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/61_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/61_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/61_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/368_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/61_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/368_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/368_place_address_city> has_label: "Uffenheim" .
 <http://bzk.fiz-karlsruhe.de/data/368_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/368_place_address_city> .
@@ -4797,6 +4902,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/369_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/369_place> .
 <http://bzk.fiz-karlsruhe.de/data/369_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/369_place> has_label: "Schweinfurt/M. Klingenhöhe 14" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/61_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/61_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/61_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/369_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/61_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/369_place_address_house> a house_number: .
@@ -4829,6 +4939,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/370_place> has_label: "Berlin-Marienfelde, Alt Marienfelde 4" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/65_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/65_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/65_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/370_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/65_extraction> .
+
+
 #<http://bzk.fiz-karlsruhe.de/data/370_place_address_house> a house_number: .
 #<http://bzk.fiz-karlsruhe.de/data/370_place_address_house> has_value: "4" .
 #<http://bzk.fiz-karlsruhe.de/data/370_place_address> has_part: <http://bzk.fiz-karlsruhe.de/data/370_place_address_house> .
@@ -4858,6 +4973,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/371_place> has_label: "Frankfurt a/M." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/70_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/70_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/70_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/371_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/70_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/371_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/371_place_address_city> has_label: "Frankfurt a/M." .
 <http://bzk.fiz-karlsruhe.de/data/371_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/371_place_address_city> .
@@ -4882,6 +5002,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/372_place> has_label: "20 Orchideenstieg 9." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/70_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/70_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/70_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/372_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/70_extraction> .
+
+
 #<http://bzk.fiz-karlsruhe.de/data/372_place_address_house> a house_number: .
 #<http://bzk.fiz-karlsruhe.de/data/372_place_address_house> has_value: "9" .
 #<http://bzk.fiz-karlsruhe.de/data/372_place_address> has_part: <http://bzk.fiz-karlsruhe.de/data/372_place_address_house> .
@@ -4899,6 +5024,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/373_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/373_place> .
 <http://bzk.fiz-karlsruhe.de/data/373_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/373_place> has_label: "Focsani/Rumänien" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/74_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/74_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/74_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/373_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/74_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/373_place_address_city> a city: .
@@ -4923,6 +5053,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/374_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/374_place> .
 <http://bzk.fiz-karlsruhe.de/data/374_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/374_place> has_label: "Acco Tzafon - Israel - Str. Herzl Block 1/4" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/74_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/74_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/74_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/374_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/74_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/374_place_address_house> a house_number: .
@@ -4954,6 +5089,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/375_place> has_label: "Plovdiv, Bulg." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/79_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/79_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/79_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/375_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/79_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/375_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/375_place_address_city> has_label: "Plovdiv" .
 <http://bzk.fiz-karlsruhe.de/data/375_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/375_place_address_city> .
@@ -4976,6 +5116,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/376_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/376_place> .
 <http://bzk.fiz-karlsruhe.de/data/376_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/376_place> has_label: "Lud, Str. Kaf Nr. 6" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/79_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/79_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/79_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/376_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/79_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/376_place_address_house> a house_number: .
@@ -5002,6 +5147,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/377_place> has_label: "Dupnitza" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/83_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/83_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/83_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/377_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/83_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/377_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/377_place_address_city> has_label: "Dupnitza" .
 <http://bzk.fiz-karlsruhe.de/data/377_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/377_place_address_city> .
@@ -5019,6 +5169,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/378_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/378_place> .
 <http://bzk.fiz-karlsruhe.de/data/378_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/378_place> has_label: "Jaffo/Israel 87 Str. Nr. 28" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/83_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/83_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/83_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/378_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/83_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/378_place_address_house> a house_number: .
@@ -5050,6 +5205,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/379_place> has_label: "Odrin/Türkei" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/88_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/88_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/88_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/379_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/88_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/379_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/379_place_address_city> has_label: "Odrin" .
 <http://bzk.fiz-karlsruhe.de/data/379_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/379_place_address_city> .
@@ -5072,6 +5232,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/380_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/380_place> .
 <http://bzk.fiz-karlsruhe.de/data/380_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/380_place> has_label: "Jaffo, Rh. 35/2" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/88_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/88_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/88_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/380_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/88_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/380_place_address_house> a house_number: .
@@ -5098,6 +5263,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/381_place> has_label: "Kiustendil" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/92_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/92_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/92_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/381_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/92_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/381_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/381_place_address_city> has_label: "Kiustendil" .
 <http://bzk.fiz-karlsruhe.de/data/381_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/381_place_address_city> .
@@ -5115,6 +5285,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/382_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/382_place> .
 <http://bzk.fiz-karlsruhe.de/data/382_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/382_place> has_label: "Jaffo, Str. 344, No. 6" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/92_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/92_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/92_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/382_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/92_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/382_place_address_house> a house_number: .
@@ -5141,6 +5316,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/383_place> has_label: "Fürstenfeldbruck" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/96_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/96_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/96_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/383_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/96_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/383_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/383_place_address_city> has_label: "Fürstenfeldbruck" .
 <http://bzk.fiz-karlsruhe.de/data/383_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/383_place_address_city> .
@@ -5158,6 +5338,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/384_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/384_place> .
 <http://bzk.fiz-karlsruhe.de/data/384_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/384_place> has_label: "Loiching/Naby., b. Dingolfing" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/96_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/96_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/96_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/384_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/96_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/384_place_address_city> a city: .
@@ -5185,6 +5370,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/385_place> has_label: "Dinkelsbühl/Mfr." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/101_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/101_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/101_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/385_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/101_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/385_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/385_place_address_city> has_label: "Dinkelsbühl" .
 <http://bzk.fiz-karlsruhe.de/data/385_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/385_place_address_city> .
@@ -5207,6 +5397,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/386_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/386_place> .
 <http://bzk.fiz-karlsruhe.de/data/386_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/386_place> has_label: "Nürnberg, Vestnertorgraben 13/Kreis Mittelfranken" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/101_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/101_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/101_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/386_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/101_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/386_place_address_house> a house_number: .
@@ -5238,6 +5433,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/387_place> has_label: "Elberfeld" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/105_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/105_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/105_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/387_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/105_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/387_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/387_place_address_city> has_label: "Elberfeld" .
 <http://bzk.fiz-karlsruhe.de/data/387_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/387_place_address_city> .
@@ -5255,6 +5455,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/388_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/388_place> .
 <http://bzk.fiz-karlsruhe.de/data/388_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/388_place> has_label: "Berlin-Zehlendorf, Teichstr.9" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/105_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/105_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/105_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/388_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/105_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/388_place_address_house> a house_number: .
@@ -5286,6 +5491,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/389_place> has_label: "Gronau Krs.Neisse" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/110_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/110_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/110_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/389_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/110_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/389_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/389_place_address_city> has_label: "Gronau" .
 <http://bzk.fiz-karlsruhe.de/data/389_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/389_place_address_city> .
@@ -5308,6 +5518,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/390_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/390_place> .
 <http://bzk.fiz-karlsruhe.de/data/390_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/390_place> has_label: "Bremerhaven-M., Langemarckstr. 28" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/110_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/110_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/110_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/390_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/110_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/390_place_address_house> a house_number: .
@@ -5335,6 +5550,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/391_place> has_label: "Kolmar/Posen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/114_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/114_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/114_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/391_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/114_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/391_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/391_place_address_city> has_label: "Kolmar" .
 <http://bzk.fiz-karlsruhe.de/data/391_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/391_place_address_city> .
@@ -5357,6 +5577,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/392_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/392_place> .
 <http://bzk.fiz-karlsruhe.de/data/392_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/392_place> has_label: "Sao Paulo/Brasilien, Rua Santa Efigenia 31" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/114_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/114_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/114_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/392_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/114_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/392_place_address_house> a house_number: .
@@ -5388,6 +5613,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/393_place> has_label: "Weiler Krs. Schw. Gmünd" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/119_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/119_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/119_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/393_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/119_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/393_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/393_place_address_city> has_label: "Weiler" .
 <http://bzk.fiz-karlsruhe.de/data/393_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/393_place_address_city> .
@@ -5410,6 +5640,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/394_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/394_place> .
 <http://bzk.fiz-karlsruhe.de/data/394_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/394_place> has_label: "Schwäb. Gmünd, Möhlerstr. 4" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/119_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/119_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/119_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/394_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/119_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/394_place_address_house> a house_number: .
@@ -5436,6 +5671,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/395_place> has_label: "Remscheid" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/124_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/124_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/124_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/395_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/124_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/395_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/395_place_address_city> has_label: "Remscheid" .
 <http://bzk.fiz-karlsruhe.de/data/395_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/395_place_address_city> .
@@ -5453,6 +5693,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/396_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/396_place> .
 <http://bzk.fiz-karlsruhe.de/data/396_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/396_place> has_label: "Remscheid-Lennep, Ringstr. 123 / Kreis Remscheid" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/124_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/124_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/124_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/396_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/124_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/396_place_address_house> a house_number: .
@@ -5490,6 +5735,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/397_place> has_label: "Hohenrode" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/129_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/129_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/129_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/397_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/129_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/397_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/397_place_address_city> has_label: "Hohenrode" .
 <http://bzk.fiz-karlsruhe.de/data/397_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/397_place_address_city> .
@@ -5507,6 +5757,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/398_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/398_place> .
 <http://bzk.fiz-karlsruhe.de/data/398_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/398_place> has_label: "Hohenrode   Haus-Nr. 29" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/129_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/129_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/129_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/398_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/129_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/398_place_address_house> a house_number: .
@@ -5527,6 +5782,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/399_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/399_place> .
 <http://bzk.fiz-karlsruhe.de/data/399_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/399_place> has_label: "Rawitsch/Krs. Breslau" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/133_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/133_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/133_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/399_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/133_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/399_place_address_city> a city: .
@@ -5551,6 +5811,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/400_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/400_place> .
 <http://bzk.fiz-karlsruhe.de/data/400_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/400_place> has_label: "Tirschenreuth Maximiliansplatz 1/Kreis Oberpfalz" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/133_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/133_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/133_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/400_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/133_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/400_place_address_house> a house_number: .
@@ -5582,6 +5847,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/401_place> has_label: "Birkenau/Hessen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/138_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/138_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/138_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/401_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/138_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/401_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/401_place_address_city> has_label: "Birkenau" .
 <http://bzk.fiz-karlsruhe.de/data/401_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/401_place_address_city> .
@@ -5604,6 +5874,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/402_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/402_place> .
 <http://bzk.fiz-karlsruhe.de/data/402_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/402_place> has_label: "Caica Postal 3579, Sao Paulo/Brasilien" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/138_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/138_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/138_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/402_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/138_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/402_place_address_house> a house_number: .
@@ -5635,6 +5910,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/403_place> has_label: "Madiorban-Hedersch/Ung." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/143_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/143_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/143_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/403_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/143_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/403_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/403_place_address_city> has_label: "Madiorban-Hedersch" .
 <http://bzk.fiz-karlsruhe.de/data/403_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/403_place_address_city> .
@@ -5657,6 +5937,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/404_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/404_place> .
 <http://bzk.fiz-karlsruhe.de/data/404_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/404_place> has_label: "DP Lager Lechfeld / Kreis Schwabmünchen" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/143_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/143_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/143_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/404_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/143_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/404_place_address_street> a street_name: .
@@ -5682,6 +5967,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/405_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/405_place> .
 <http://bzk.fiz-karlsruhe.de/data/405_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/405_place> has_label: "241 West 108th Street New York 25" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/148_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/148_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/148_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/405_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/148_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/405_place_address_house> a house_number: .
@@ -5714,6 +6004,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/406_place> has_label: "Berlin" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/152_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/152_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/152_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/406_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/152_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/406_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/406_place_address_city> has_label: "Berlin" .
 <http://bzk.fiz-karlsruhe.de/data/406_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/406_place_address_city> .
@@ -5731,6 +6026,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/407_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/407_place> .
 <http://bzk.fiz-karlsruhe.de/data/407_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/407_place> has_label: "284 E 2nd.Str. New York City N.Y. USA" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/152_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/152_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/152_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/407_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/152_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/407_place_address_house> a house_number: .
@@ -5768,6 +6068,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/408_place> has_label: "Pabianice - Polen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/157_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/157_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/157_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/408_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/157_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/408_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/408_place_address_city> has_label: "Pabianice" .
 <http://bzk.fiz-karlsruhe.de/data/408_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/408_place_address_city> .
@@ -5792,6 +6097,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/409_place> has_label: "Sülzbach/Opf." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/161_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/161_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/161_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/409_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/161_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/409_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/409_place_address_city> has_label: "Sülzbach" .
 <http://bzk.fiz-karlsruhe.de/data/409_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/409_place_address_city> .
@@ -5814,6 +6124,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/410_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/410_place> .
 <http://bzk.fiz-karlsruhe.de/data/410_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/410_place> has_label: "1 Higholere Ave., Rockdale NSW Sydney Australien" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/161_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/161_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/161_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/410_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/161_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/410_place_address_house> a house_number: .
@@ -5855,6 +6170,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/411_place> has_label: "Theresienstadt" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/161_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/161_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/161_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/411_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/161_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/411_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/411_place_address_city> has_label: "Theresienstadt" .
 <http://bzk.fiz-karlsruhe.de/data/411_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/411_place_address_city> .
@@ -5872,6 +6192,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/412_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/412_place> .
 <http://bzk.fiz-karlsruhe.de/data/412_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/412_place> has_label: "Pungesti Vaslui" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/166_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/166_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/166_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/412_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/166_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/412_place_address_city> a city: .
@@ -5898,6 +6223,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/413_place> has_label: "Kfar Saba Machano Ognen, Israel" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/166_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/166_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/166_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/413_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/166_extraction> .
+
+
 #<http://bzk.fiz-karlsruhe.de/data/413_place_address_street> a street_name: .
 #<http://bzk.fiz-karlsruhe.de/data/413_place_address_street> has_value: "Machane Ognen" .
 #<http://bzk.fiz-karlsruhe.de/data/413_place_address> has_part: <http://bzk.fiz-karlsruhe.de/data/413_place_address_street> .
@@ -5920,6 +6250,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/414_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/414_place> .
 <http://bzk.fiz-karlsruhe.de/data/414_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/414_place> has_label: "Richen Krs. Sinsheim" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/171_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/171_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/171_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/414_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/171_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/414_place_address_city> a city: .
@@ -5946,6 +6281,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/415_place> has_label: "Ittlingen Krs. Sinsheim" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/171_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/171_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/171_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/415_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/171_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/415_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/415_place_address_city> has_label: "Ittlingen" .
 <http://bzk.fiz-karlsruhe.de/data/415_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/415_place_address_city> .
@@ -5965,6 +6305,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/416_place> has_label: "Richen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/176_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/176_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/176_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/416_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/176_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/416_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/416_place_address_city> has_label: "Richen" .
 <http://bzk.fiz-karlsruhe.de/data/416_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/416_place_address_city> .
@@ -5982,6 +6327,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/417_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/417_place> .
 <http://bzk.fiz-karlsruhe.de/data/417_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/417_place> has_label: "Ittlingen Krs. Sinsheim/Elsenz" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/176_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/176_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/176_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/417_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/176_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/417_place_address_city> a city: .
@@ -6008,6 +6358,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/418_place> has_label: "Schleiz" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/176_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/176_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/176_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/418_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/176_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/418_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/418_place_address_city> has_label: "Schleiz" .
 <http://bzk.fiz-karlsruhe.de/data/418_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/418_place_address_city> .
@@ -6025,6 +6380,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/419_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/419_place> .
 <http://bzk.fiz-karlsruhe.de/data/419_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/419_place> has_label: "Ittlingen" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/176_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/176_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/176_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/419_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/176_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/419_place_address_city> a city: .
@@ -6046,6 +6406,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/420_place> has_label: "Steinbach am Glan" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/180_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/180_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/180_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/420_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/180_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/420_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/420_place_address_city> has_label: "Steinbach am Glan" .
 <http://bzk.fiz-karlsruhe.de/data/420_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/420_place_address_city> .
@@ -6063,6 +6428,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/421_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/421_place> .
 <http://bzk.fiz-karlsruhe.de/data/421_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/421_place> has_label: "31-77 32nd Street, Long Island City 6, N.Y. USA" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/180_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/180_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/180_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/421_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/180_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/421_place_address_house> a house_number: .
@@ -6104,6 +6474,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/422_place> has_label: "Nordheim/Krs. Heilbronn/N." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/184_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/184_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/184_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/422_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/184_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/422_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/422_place_address_city> has_label: "Nordheim" .
 <http://bzk.fiz-karlsruhe.de/data/422_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/422_place_address_city> .
@@ -6131,6 +6506,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/423_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/423_place> .
 <http://bzk.fiz-karlsruhe.de/data/423_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/423_place> has_label: "Nordheim/Krs. Heilbronn/N, Kelterstr. 37." .
+
+
+<http://bzk.fiz-karlsruhe.de/data/184_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/184_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/184_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/423_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/184_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/423_place_address_house> a house_number: .
@@ -6167,6 +6547,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/424_place> has_label: "Rava Russka (Russland)" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/188_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/188_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/188_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/424_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/188_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/424_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/424_place_address_city> has_label: "Rava Russka" .
 <http://bzk.fiz-karlsruhe.de/data/424_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/424_place_address_city> .
@@ -6189,6 +6574,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/425_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/425_place> .
 <http://bzk.fiz-karlsruhe.de/data/425_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/425_place> has_label: "45, Ruppin Str., Tel-Aviv (Israel)" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/188_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/188_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/188_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/425_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/188_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/425_place_address_house> a house_number: .
@@ -6220,6 +6610,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/426_place> has_label: "Nürnberg" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/192_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/192_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/192_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/426_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/192_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/426_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/426_place_address_city> has_label: "Nürnberg" .
 <http://bzk.fiz-karlsruhe.de/data/426_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/426_place_address_city> .
@@ -6237,6 +6632,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/427_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/427_place> .
 <http://bzk.fiz-karlsruhe.de/data/427_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/427_place> has_label: "Urfahr/Linz Österr. Gründberg 166" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/192_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/192_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/192_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/427_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/192_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/427_place_address_house> a house_number: .
@@ -6273,6 +6673,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/428_place> has_label: "Coesfeld" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/197_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/197_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/197_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/428_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/197_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/428_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/428_place_address_city> has_label: "Coesfeld" .
 <http://bzk.fiz-karlsruhe.de/data/428_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/428_place_address_city> .
@@ -6290,6 +6695,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/429_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/429_place> .
 <http://bzk.fiz-karlsruhe.de/data/429_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/429_place> has_label: "Coesfeld, Bahnhofstr. 56" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/197_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/197_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/197_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/429_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/197_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/429_place_address_house> a house_number: .
@@ -6316,6 +6726,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/430_place> has_label: "Schnaittenbach" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/201_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/201_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/201_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/430_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/201_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/430_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/430_place_address_city> has_label: "Schnaittenbach" .
 <http://bzk.fiz-karlsruhe.de/data/430_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/430_place_address_city> .
@@ -6333,6 +6748,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/431_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/431_place> .
 <http://bzk.fiz-karlsruhe.de/data/431_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/431_place> has_label: "Amberg, Grabenstr. 15 Opf." .
+
+
+<http://bzk.fiz-karlsruhe.de/data/201_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/201_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/201_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/431_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/201_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/431_place_address_house> a house_number: .
@@ -6364,6 +6784,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/432_place> has_label: "München" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/205_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/205_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/205_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/432_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/205_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/432_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/432_place_address_city> has_label: "München" .
 <http://bzk.fiz-karlsruhe.de/data/432_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/432_place_address_city> .
@@ -6381,6 +6806,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/433_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/433_place> .
 <http://bzk.fiz-karlsruhe.de/data/433_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/433_place> has_label: "Mindelheim, Bahnhofstr.14, Krs. Schwaben." .
+
+
+<http://bzk.fiz-karlsruhe.de/data/205_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/205_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/205_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/433_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/205_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/433_place_address_house> a house_number: .
@@ -6412,6 +6842,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/434_place> has_label: "München" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/205_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/205_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/205_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/434_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/205_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/434_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/434_place_address_city> has_label: "München" .
 <http://bzk.fiz-karlsruhe.de/data/434_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/434_place_address_city> .
@@ -6431,6 +6866,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/435_place> has_label: "K.Z. Mauthausen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/205_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/205_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/205_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/435_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/205_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/435_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/435_place_address_city> has_label: "Mauthausen" .
 <http://bzk.fiz-karlsruhe.de/data/435_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/435_place_address_city> .
@@ -6448,6 +6888,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/436_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/436_place> .
 <http://bzk.fiz-karlsruhe.de/data/436_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/436_place> has_label: "München, Odeonsplatz 1/3" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/205_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/205_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/205_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/436_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/205_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/436_place_address_house> a house_number: .
@@ -6475,6 +6920,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/437_place> has_label: "Trier" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/210_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/210_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/210_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/437_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/210_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/437_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/437_place_address_city> has_label: "Trier" .
 <http://bzk.fiz-karlsruhe.de/data/437_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/437_place_address_city> .
@@ -6492,6 +6942,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/438_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/438_place> .
 <http://bzk.fiz-karlsruhe.de/data/438_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/438_place> has_label: "Trier Im Froschepfuhl 129" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/210_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/210_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/210_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/438_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/210_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/438_place_address_house> a house_number: .
@@ -6518,6 +6973,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/439_place> has_label: "Schweinfurt" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/214_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/214_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/214_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/439_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/214_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/439_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/439_place_address_city> has_label: "Schweinfurt" .
 <http://bzk.fiz-karlsruhe.de/data/439_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/439_place_address_city> .
@@ -6535,6 +6995,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/440_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/440_place> .
 <http://bzk.fiz-karlsruhe.de/data/440_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/440_place> has_label: "Toulouse (Hte. Garonne), 140, Cité Madrid" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/214_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/214_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/214_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/440_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/214_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/440_place_address_house> a house_number: .
@@ -6566,6 +7031,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/441_place> has_label: "Bevensen (Uelzen)" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/219_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/219_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/219_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/441_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/219_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/441_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/441_place_address_city> has_label: "Bevensen" .
 <http://bzk.fiz-karlsruhe.de/data/441_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/441_place_address_city> .
@@ -6588,6 +7058,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/442_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/442_place> .
 <http://bzk.fiz-karlsruhe.de/data/442_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/442_place> has_label: "Hamburg 36, Thielbek 2 III" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/219_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/219_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/219_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/442_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/219_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/442_place_address_unit> a unit_number: .
@@ -6625,6 +7100,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/443_place> has_label: "Wereshchaky-Ukraine" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/224_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/224_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/224_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/443_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/224_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/443_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/443_place_address_city> has_label: "Wereshchaky" .
 <http://bzk.fiz-karlsruhe.de/data/443_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/443_place_address_city> .
@@ -6649,6 +7129,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/444_place> has_label: "Bad Kreuznach" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/229_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/229_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/229_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/444_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/229_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/444_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/444_place_address_city> has_label: "Bad Kreuznach" .
 <http://bzk.fiz-karlsruhe.de/data/444_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/444_place_address_city> .
@@ -6666,6 +7151,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/445_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/445_place> .
 <http://bzk.fiz-karlsruhe.de/data/445_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/445_place> has_label: "Bad Kreuznach Schöne Aussicht 12" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/229_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/229_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/229_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/445_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/229_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/445_place_address_house> a house_number: .
@@ -6692,6 +7182,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/446_place> has_label: "Köln-Dünnwald" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/233_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/233_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/233_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/446_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/233_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/446_place_address_neighborhood> a neighborhood: .
 <http://bzk.fiz-karlsruhe.de/data/446_place_address_neighborhood> has_label: "Dünnwald" .
 <http://bzk.fiz-karlsruhe.de/data/446_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/446_place_address_neighborhood> .
@@ -6714,6 +7209,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/447_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/447_place> .
 <http://bzk.fiz-karlsruhe.de/data/447_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/447_place> has_label: "Köln-Dünnwald, Prämonstratenserstr. 72 Köln" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/233_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/233_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/233_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/447_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/233_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/447_place_address_house> a house_number: .
@@ -6751,6 +7251,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/448_place> has_label: "Zborow - Polen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/237_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/237_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/237_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/448_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/237_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/448_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/448_place_address_city> has_label: "Zborow" .
 <http://bzk.fiz-karlsruhe.de/data/448_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/448_place_address_city> .
@@ -6775,6 +7280,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/449_place> has_label: "Obernau, Krs. Tübingen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/242_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/242_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/242_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/449_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/242_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/449_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/449_place_address_city> has_label: "Obernau" .
 <http://bzk.fiz-karlsruhe.de/data/449_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/449_place_address_city> .
@@ -6797,6 +7307,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/450_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/450_place> .
 <http://bzk.fiz-karlsruhe.de/data/450_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/450_place> has_label: "Obernau, Krs. Tübingen, Niedernauer Str. 59" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/242_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/242_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/242_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/450_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/242_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/450_place_address_house> a house_number: .
@@ -6828,6 +7343,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/451_place> has_label: "Michelstadt/Odw." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/247_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/247_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/247_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/451_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/247_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/451_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/451_place_address_city> has_label: "Michelstadt" .
 <http://bzk.fiz-karlsruhe.de/data/451_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/451_place_address_city> .
@@ -6850,6 +7370,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/452_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/452_place> .
 <http://bzk.fiz-karlsruhe.de/data/452_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/452_place> has_label: "Ingelheim/Krs. Bingen, Ob. Böhlstr. 4" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/247_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/247_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/247_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/452_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/247_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/452_place_address_house> a house_number: .
@@ -6881,6 +7406,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/453_place> has_label: "Klingenberg/M. ; Michelstadt" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/247_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/247_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/247_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/453_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/247_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/453_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/453_place_address_city> has_label: "Klingenberg/M. ; Michelstadt" .
 <http://bzk.fiz-karlsruhe.de/data/453_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/453_place_address_city> .
@@ -6905,6 +7435,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/454_place> has_label: "Neuwied" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/252_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/252_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/252_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/454_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/252_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/454_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/454_place_address_city> has_label: "Neuwied" .
 <http://bzk.fiz-karlsruhe.de/data/454_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/454_place_address_city> .
@@ -6922,6 +7457,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/455_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/455_place> .
 <http://bzk.fiz-karlsruhe.de/data/455_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/455_place> has_label: "Neuwied/Rh. Werftstr. 8" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/252_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/252_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/252_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/455_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/252_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/455_place_address_house> a house_number: .
@@ -6953,6 +7493,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/456_place> has_label: "Neu Isenburg" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/257_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/257_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/257_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/456_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/257_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/456_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/456_place_address_city> has_label: "Neu Isenburg" .
 <http://bzk.fiz-karlsruhe.de/data/456_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/456_place_address_city> .
@@ -6970,6 +7515,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/457_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/457_place> .
 <http://bzk.fiz-karlsruhe.de/data/457_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/457_place> has_label: "Sprendlingen, Wingertstr. 22 Hinterhaus" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/257_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/257_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/257_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/457_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/257_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/457_place_address_unit> a unit_number: .
@@ -7001,6 +7551,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/458_place> has_label: "Hagen-Haspe" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/261_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/261_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/261_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/458_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/261_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/458_place_address_neighborhood> a neighborhood: .
 <http://bzk.fiz-karlsruhe.de/data/458_place_address_neighborhood> has_label: "Haspe" .
 <http://bzk.fiz-karlsruhe.de/data/458_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/458_place_address_neighborhood> .
@@ -7023,6 +7578,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/459_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/459_place> .
 <http://bzk.fiz-karlsruhe.de/data/459_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/459_place> has_label: "Düsseldorf, Stahlwerkstr. 1/Düsseldorf" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/261_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/261_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/261_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/459_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/261_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/459_place_address_house> a house_number: .
@@ -7060,6 +7620,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/460_place> has_label: "Gymeskoezeplok/Ungarn" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/265_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/265_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/265_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/460_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/265_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/460_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/460_place_address_city> has_label: "Gymeskoezeplok" .
 <http://bzk.fiz-karlsruhe.de/data/460_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/460_place_address_city> .
@@ -7082,6 +7647,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/461_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/461_place> .
 <http://bzk.fiz-karlsruhe.de/data/461_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/461_place> has_label: "3/51 Roscoe Street, Bondi Sydney/Austr." .
+
+
+<http://bzk.fiz-karlsruhe.de/data/265_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/265_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/265_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/461_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/265_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/461_place_address_unit> a unit_number: .
@@ -7123,6 +7693,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/462_place> has_label: "Wehlau i/Ostpr." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/270_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/270_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/270_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/462_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/270_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/462_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/462_place_address_city> has_label: "Wehlau" .
 <http://bzk.fiz-karlsruhe.de/data/462_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/462_place_address_city> .
@@ -7147,6 +7722,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/463_place> has_label: "Bielefeld" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/274_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/274_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/274_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/463_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/274_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/463_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/463_place_address_city> has_label: "Bielefeld" .
 <http://bzk.fiz-karlsruhe.de/data/463_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/463_place_address_city> .
@@ -7164,6 +7744,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/464_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/464_place> .
 <http://bzk.fiz-karlsruhe.de/data/464_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/464_place> has_label: "Bielefeld, Schildescherstr. 88 Reg. Bez. Detmold" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/274_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/274_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/274_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/464_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/274_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/464_place_address_house> a house_number: .
@@ -7195,6 +7780,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/465_place> has_label: "Wiesbaden" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/279_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/279_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/279_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/465_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/279_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/465_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/465_place_address_city> has_label: "Wiesbaden" .
 <http://bzk.fiz-karlsruhe.de/data/465_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/465_place_address_city> .
@@ -7212,6 +7802,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/466_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/466_place> .
 <http://bzk.fiz-karlsruhe.de/data/466_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/466_place> has_label: "Audincourt/Doubs/France, 3, Rue de la Yvotte" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/279_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/279_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/279_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/466_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/279_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/466_place_address_house> a house_number: .
@@ -7248,6 +7843,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/467_place> has_label: "KZ" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/279_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/279_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/279_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/467_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/279_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/281_death> a death_process_boundary: . 
 <http://bzk.fiz-karlsruhe.de/data/281_death> has_participant: <http://bzk.fiz-karlsruhe.de/data/281> .
 
@@ -7260,6 +7860,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/468_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/468_place> .
 <http://bzk.fiz-karlsruhe.de/data/468_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/468_place> has_label: "Bremen" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/284_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/284_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/284_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/468_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/284_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/468_place_address_city> a city: .
@@ -7279,6 +7884,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/469_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/469_place> .
 <http://bzk.fiz-karlsruhe.de/data/469_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/469_place> has_label: "Bremen, Halligenstrasse 17/Bremen" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/284_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/284_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/284_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/469_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/284_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/469_place_address_house> a house_number: .
@@ -7311,6 +7921,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/470_place> has_label: "Boryslaw/Polen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/288_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/288_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/288_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/470_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/288_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/470_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/470_place_address_city> has_label: "Boryslaw" .
 <http://bzk.fiz-karlsruhe.de/data/470_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/470_place_address_city> .
@@ -7335,6 +7950,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/471_place> has_label: "Berlin" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/293_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/293_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/293_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/471_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/293_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/471_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/471_place_address_city> has_label: "Berlin" .
 <http://bzk.fiz-karlsruhe.de/data/471_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/471_place_address_city> .
@@ -7352,6 +7972,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/472_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/472_place> .
 <http://bzk.fiz-karlsruhe.de/data/472_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/472_place> has_label: "Hannover Im Moore 35" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/293_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/293_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/293_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/472_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/293_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/472_place_address_house> a house_number: .
@@ -7376,6 +8001,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/473_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/473_place> .
 <http://bzk.fiz-karlsruhe.de/data/473_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/473_place> has_label: "451 Orange Street SE Washington DC" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/293_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/293_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/293_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/473_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/293_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/473_place_address_house> a house_number: .
@@ -7413,6 +8043,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/474_place> has_label: "Rowne/Polen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/297_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/297_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/297_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/474_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/297_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/474_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/474_place_address_city> has_label: "Rowne" .
 <http://bzk.fiz-karlsruhe.de/data/474_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/474_place_address_city> .
@@ -7437,6 +8072,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/475_place> has_label: "Bat Yam Israel" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/297_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/297_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/297_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/475_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/297_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/475_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/475_place_address_city> has_label: "Bat Yam" .
 <http://bzk.fiz-karlsruhe.de/data/475_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/475_place_address_city> .
@@ -7454,6 +8094,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/476_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/476_place> .
 <http://bzk.fiz-karlsruhe.de/data/476_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/476_place> has_label: "Lodz/Polen" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/297_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/297_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/297_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/476_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/297_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/476_place_address_city> a city: .
@@ -7480,6 +8125,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/477_place> has_label: "Czenstochau/Polen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/301_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/301_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/301_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/477_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/301_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/477_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/477_place_address_city> has_label: "Czenstochau" .
 <http://bzk.fiz-karlsruhe.de/data/477_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/477_place_address_city> .
@@ -7502,6 +8152,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/478_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/478_place> .
 <http://bzk.fiz-karlsruhe.de/data/478_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/478_place> has_label: "Sdeh Warburg Erif 5 b. Kfar Saba" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/301_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/301_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/301_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/478_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/301_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/478_place_address_house> a house_number: .
@@ -7534,6 +8189,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/479_place> has_label: "Tagu-Mures/Rum." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/305_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/305_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/305_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/479_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/305_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/479_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/479_place_address_city> has_label: "Tagu-Mures" .
 <http://bzk.fiz-karlsruhe.de/data/479_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/479_place_address_city> .
@@ -7558,6 +8218,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/480_place> has_label: "Hannover" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/309_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/309_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/309_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/480_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/309_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/480_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/480_place_address_city> has_label: "Hannover" .
 <http://bzk.fiz-karlsruhe.de/data/480_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/480_place_address_city> .
@@ -7575,6 +8240,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/481_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/481_place> .
 <http://bzk.fiz-karlsruhe.de/data/481_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/481_place> has_label: "Hannover Göttinger Chaussee 39." .
+
+
+<http://bzk.fiz-karlsruhe.de/data/309_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/309_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/309_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/481_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/309_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/481_place_address_house> a house_number: .
@@ -7601,6 +8271,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/482_place> has_label: "Remscheid" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/314_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/314_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/314_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/482_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/314_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/482_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/482_place_address_city> has_label: "Remscheid" .
 <http://bzk.fiz-karlsruhe.de/data/482_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/482_place_address_city> .
@@ -7618,6 +8293,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/483_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/483_place> .
 <http://bzk.fiz-karlsruhe.de/data/483_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/483_place> has_label: "Wuppertal-E., Schleswigerstr. 62" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/314_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/314_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/314_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/483_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/314_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/483_place_address_house> a house_number: .
@@ -7644,6 +8324,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/484_place> has_label: "Giessen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/318_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/318_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/318_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/484_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/318_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/484_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/484_place_address_city> has_label: "Giessen" .
 <http://bzk.fiz-karlsruhe.de/data/484_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/484_place_address_city> .
@@ -7661,6 +8346,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/485_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/485_place> .
 <http://bzk.fiz-karlsruhe.de/data/485_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/485_place> has_label: "Kinzenbach, Waldstr. 55 b/Wetzlar" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/318_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/318_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/318_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/485_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/318_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/485_place_address_house> a house_number: .
@@ -7693,6 +8383,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/486_place> has_label: "Wuppertal-E., Flensburgerstr. 56 Reg. Bez. Düsseldorf" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/322_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/322_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/322_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/486_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/322_extraction> .
+
+
 #<http://bzk.fiz-karlsruhe.de/data/486_place_address_house> a house_number: .
 #<http://bzk.fiz-karlsruhe.de/data/486_place_address_house> has_value: "56" .
 #<http://bzk.fiz-karlsruhe.de/data/486_place_address> has_part: <http://bzk.fiz-karlsruhe.de/data/486_place_address_house> .
@@ -7722,6 +8417,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/487_place> has_label: "Mannheim" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/326_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/326_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/326_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/487_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/326_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/487_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/487_place_address_city> has_label: "Mannheim" .
 <http://bzk.fiz-karlsruhe.de/data/487_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/487_place_address_city> .
@@ -7739,6 +8439,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/488_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/488_place> .
 <http://bzk.fiz-karlsruhe.de/data/488_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/488_place> has_label: "Meschek Ginossar/Israel, Post Tiberias" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/326_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/326_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/326_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/488_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/326_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/488_place_address_neighborhood> a neighborhood: .
@@ -7765,6 +8470,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/489_place> has_label: "Eichstetten Kr. Emmendingen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/326_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/326_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/326_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/489_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/326_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/489_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/489_place_address_city> has_label: "Eichstetten" .
 <http://bzk.fiz-karlsruhe.de/data/489_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/489_place_address_city> .
@@ -7789,6 +8499,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/490_place> has_label: "verschollen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/326_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/326_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/326_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/490_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/326_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/328_death> a death_process_boundary: . 
 <http://bzk.fiz-karlsruhe.de/data/328_death> has_participant: <http://bzk.fiz-karlsruhe.de/data/328> .
 
@@ -7801,6 +8516,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/491_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/491_place> .
 <http://bzk.fiz-karlsruhe.de/data/491_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/491_place> has_label: "Lemberg Polen" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/330_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/330_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/330_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/491_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/330_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/491_place_address_city> a city: .
@@ -7825,6 +8545,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/492_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/492_place> .
 <http://bzk.fiz-karlsruhe.de/data/492_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/492_place> has_label: "Schikun Nowe-Nejman Doar Ramat aim 54 Israel" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/330_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/330_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/330_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/492_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/330_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/492_place_address_house> a house_number: .
@@ -7856,6 +8581,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/493_place> has_label: "Zarki/Polen" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/334_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/334_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/334_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/493_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/334_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/493_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/493_place_address_city> has_label: "Zarki" .
 <http://bzk.fiz-karlsruhe.de/data/493_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/493_place_address_city> .
@@ -7880,6 +8610,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/494_place> has_label: "Berschewa/Israel" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/334_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/334_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/334_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/494_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/334_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/494_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/494_place_address_city> has_label: "Berschewa" .
 <http://bzk.fiz-karlsruhe.de/data/494_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/494_place_address_city> .
@@ -7897,6 +8632,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/495_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/495_place> .
 <http://bzk.fiz-karlsruhe.de/data/495_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/495_place> has_label: "Sosnowice/Polen" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/338_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/338_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/338_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/495_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/338_extraction> .
 
 
 <http://bzk.fiz-karlsruhe.de/data/495_place_address_city> a city: .
@@ -7921,6 +8661,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/496_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/496_place> .
 <http://bzk.fiz-karlsruhe.de/data/496_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/496_place> has_label: "2114-79 St. Jackson Heights. N.Y. USA" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/338_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/338_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/338_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/496_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/338_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/496_place_address_house> a house_number: .
@@ -7957,6 +8702,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/497_place> has_label: "Losone CSR" .
 
 
+<http://bzk.fiz-karlsruhe.de/data/342_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/342_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/342_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/497_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/342_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/497_place_address_city> a city: .
 <http://bzk.fiz-karlsruhe.de/data/497_place_address_city> has_label: "Losone" .
 <http://bzk.fiz-karlsruhe.de/data/497_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/497_place_address_city> .
@@ -7979,6 +8729,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/498_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/498_place> .
 <http://bzk.fiz-karlsruhe.de/data/498_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/498_place> has_label: "1544, Union St., Brooklyn, 13 N.Y." .
+
+
+<http://bzk.fiz-karlsruhe.de/data/342_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/342_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/342_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/498_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/342_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/498_place_address_house> a house_number: .
@@ -8016,6 +8771,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/499_place> has_label: "Rum." .
 
 
+<http://bzk.fiz-karlsruhe.de/data/346_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/346_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/346_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/499_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/346_extraction> .
+
+
 <http://bzk.fiz-karlsruhe.de/data/499_place_address_country> a country: .
 <http://bzk.fiz-karlsruhe.de/data/499_place_address_country> has_label: "Rum." .
 <http://bzk.fiz-karlsruhe.de/data/499_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/499_place_address_country> .
@@ -8033,6 +8793,11 @@ has_value: a owl:DatatypeProperty .
 <http://bzk.fiz-karlsruhe.de/data/500_place_address> is_about: <http://bzk.fiz-karlsruhe.de/data/500_place> .
 <http://bzk.fiz-karlsruhe.de/data/500_place> a place: . 
 <http://bzk.fiz-karlsruhe.de/data/500_place> has_label: "Bnei Brack Isr. Raw Oto St. 16" .
+
+
+<http://bzk.fiz-karlsruhe.de/data/346_extraction> a data_extraction: .
+<http://bzk.fiz-karlsruhe.de/data/346_extraction> has_input: <http://bzk.fiz-karlsruhe.de/data/346_digicard> .
+<http://bzk.fiz-karlsruhe.de/data/500_place_address> output_of: <http://bzk.fiz-karlsruhe.de/data/346_extraction> .
 
 
 #<http://bzk.fiz-karlsruhe.de/data/500_place_address_house> a house_number: .

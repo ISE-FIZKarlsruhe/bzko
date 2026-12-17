@@ -17,17 +17,6 @@ PREFIX xsd:         <http://www.w3.org/2001/XMLSchema#>
         rdf:type  sh:PropertyShape;
         sh:path   <http://purl.obolibrary.org/obo/RO_0000079> .
 
-<http://purl.obolibrary.org/obo/BFO_0000035-http___purl.obolibrary.org_obo_BFO_0000199>
-        rdf:type     sh:PropertyShape;
-        sh:class     <http://purl.obolibrary.org/obo/BFO_0000008>;
-        sh:maxCount  1;
-        sh:path      <http://purl.obolibrary.org/obo/BFO_0000199> .
-
-<http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_RO_0000059>
-        rdf:type  sh:PropertyShape;
-        sh:class  <http://purl.obolibrary.org/obo/BFO_0000031>;
-        sh:path   <http://purl.obolibrary.org/obo/RO_0000059> .
-
 <http://purl.obolibrary.org/obo/BFO_0000020-http___purl.obolibrary.org_obo_RO_0000059>
         rdf:type  sh:PropertyShape;
         sh:class  <http://purl.obolibrary.org/obo/BFO_0000031>;
@@ -37,14 +26,6 @@ PREFIX xsd:         <http://www.w3.org/2001/XMLSchema#>
         rdf:type  sh:PropertyShape;
         sh:class  <http://purl.obolibrary.org/obo/IAO_0000030>;
         sh:path   <http://purl.obolibrary.org/obo/IAO_0000235> .
-
-<http://purl.obolibrary.org/obo/BFO_0000040-http___purl.obolibrary.org_obo_BFO_0000183>
-        rdf:type  sh:PropertyShape;
-        sh:path   <http://purl.obolibrary.org/obo/BFO_0000183> .
-
-<http://purl.obolibrary.org/obo/BFO_0000031-http___purl.obolibrary.org_obo_RO_0000058>
-        rdf:type  sh:PropertyShape;
-        sh:path   <http://purl.obolibrary.org/obo/RO_0000058> .
 
 <http://purl.obolibrary.org/obo/BFO_0000017-http___purl.obolibrary.org_obo_BFO_0000054>
         rdf:type  sh:PropertyShape;
@@ -90,10 +71,6 @@ PREFIX xsd:         <http://www.w3.org/2001/XMLSchema#>
         sh:class  <http://purl.obolibrary.org/obo/BFO_0000017>;
         sh:path   <http://purl.obolibrary.org/obo/BFO_0000055> .
 
-<http://purl.obolibrary.org/obo/BFO_0000034>
-        rdf:type     rdfs:Class , sh:NodeShape;
-        sh:property  <http://purl.obolibrary.org/obo/BFO_0000034-http___purl.obolibrary.org_obo_RO_0000079> .
-
 <http://purl.obolibrary.org/obo/BFO_0000029-http___purl.obolibrary.org_obo_BFO_0000183>
         rdf:type  sh:PropertyShape;
         sh:path   <http://purl.obolibrary.org/obo/BFO_0000183> .
@@ -103,21 +80,50 @@ PREFIX xsd:         <http://www.w3.org/2001/XMLSchema#>
         sh:class  <http://purl.obolibrary.org/obo/BFO_0000002>;
         sh:path   <http://purl.obolibrary.org/obo/RO_0002566> .
 
-<http://purl.obolibrary.org/obo/BFO_0000035>
-        rdf:type     rdfs:Class , sh:NodeShape;
-        sh:property  <http://purl.obolibrary.org/obo/BFO_0000035-http___purl.obolibrary.org_obo_BFO_0000066> , <http://purl.obolibrary.org/obo/BFO_0000035-http___purl.obolibrary.org_obo_BFO_0000199> .
+<http://purl.obolibrary.org/obo/BFO_0000003-http___purl.obolibrary.org_obo_BFO_0000063>
+        rdf:type  sh:PropertyShape;
+        sh:class  <http://purl.obolibrary.org/obo/BFO_0000003>;
+        sh:path   <http://purl.obolibrary.org/obo/BFO_0000063> .
 
 <http://purl.obolibrary.org/obo/BFO_0000035-http___purl.obolibrary.org_obo_BFO_0000066>
         rdf:type  sh:PropertyShape;
         sh:path   <http://purl.obolibrary.org/obo/BFO_0000066> .
 
-<http://purl.obolibrary.org/obo/BFO_0000031>
+<http://purl.obolibrary.org/obo/BFO_0000035-http___purl.obolibrary.org_obo_BFO_0000199>
+        rdf:type     sh:PropertyShape;
+        sh:class     <http://purl.obolibrary.org/obo/BFO_0000008>;
+        sh:maxCount  1;
+        sh:path      <http://purl.obolibrary.org/obo/BFO_0000199> .
+
+<http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_RO_0000059>
+        rdf:type  sh:PropertyShape;
+        sh:class  <http://purl.obolibrary.org/obo/BFO_0000031>;
+        sh:path   <http://purl.obolibrary.org/obo/RO_0000059> .
+
+<http://purl.obolibrary.org/obo/BFO_0000040-http___purl.obolibrary.org_obo_BFO_0000183>
+        rdf:type  sh:PropertyShape;
+        sh:path   <http://purl.obolibrary.org/obo/BFO_0000183> .
+
+<http://purl.obolibrary.org/obo/BFO_0000035>
         rdf:type     rdfs:Class , sh:NodeShape;
-        sh:property  <http://purl.obolibrary.org/obo/BFO_0000031-http___purl.obolibrary.org_obo_RO_0000058> .
+        sh:property  <http://purl.obolibrary.org/obo/BFO_0000035-http___purl.obolibrary.org_obo_BFO_0000066> , <http://purl.obolibrary.org/obo/BFO_0000035-http___purl.obolibrary.org_obo_BFO_0000199> .
+
+<http://purl.obolibrary.org/obo/BFO_0000031-http___purl.obolibrary.org_obo_RO_0000058>
+        rdf:type  sh:PropertyShape;
+        sh:path   <http://purl.obolibrary.org/obo/RO_0000058> .
+
+<http://purl.obolibrary.org/obo/BFO_0000003-http___purl.obolibrary.org_obo_BFO_0000062>
+        rdf:type  sh:PropertyShape;
+        sh:class  <http://purl.obolibrary.org/obo/BFO_0000003>;
+        sh:path   <http://purl.obolibrary.org/obo/BFO_0000062> .
 
 <http://purl.obolibrary.org/obo/BFO_0000040>
         rdf:type     rdfs:Class , sh:NodeShape;
         sh:property  <http://purl.obolibrary.org/obo/BFO_0000040-http___purl.obolibrary.org_obo_BFO_0000183> .
+
+<http://purl.obolibrary.org/obo/BFO_0000034>
+        rdf:type     rdfs:Class , sh:NodeShape;
+        sh:property  <http://purl.obolibrary.org/obo/BFO_0000034-http___purl.obolibrary.org_obo_RO_0000079> .
 
 <http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_BFO_0000199>
         rdf:type     sh:PropertyShape;
@@ -125,25 +131,13 @@ PREFIX xsd:         <http://www.w3.org/2001/XMLSchema#>
         sh:maxCount  1;
         sh:path      <http://purl.obolibrary.org/obo/BFO_0000199> .
 
-<http://purl.obolibrary.org/obo/BFO_0000020>
-        rdf:type     sh:NodeShape , rdfs:Class;
-        sh:property  <http://purl.obolibrary.org/obo/BFO_0000020-http___purl.obolibrary.org_obo_RO_0000059> .
+<http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_RO_0002233>
+        rdf:type  sh:PropertyShape;
+        sh:path   <http://purl.obolibrary.org/obo/RO_0002233> .
 
 <http://purl.obolibrary.org/obo/BFO_0000029>
         rdf:type     sh:NodeShape , rdfs:Class;
         sh:property  <http://purl.obolibrary.org/obo/BFO_0000029-http___purl.obolibrary.org_obo_BFO_0000183> .
-
-<http://purl.obolibrary.org/obo/BFO_0000003>
-        rdf:type     rdfs:Class , sh:NodeShape;
-        sh:property  <http://purl.obolibrary.org/obo/BFO_0000003-http___purl.obolibrary.org_obo_RO_0000057> .
-
-<http://purl.obolibrary.org/obo/BFO_0000002>
-        rdf:type     rdfs:Class , sh:NodeShape;
-        sh:property  <http://purl.obolibrary.org/obo/BFO_0000002-http___purl.obolibrary.org_obo_RO_0002566> , <http://purl.obolibrary.org/obo/BFO_0000002-http___purl.obolibrary.org_obo_RO_0000056> .
-
-<http://purl.obolibrary.org/obo/BFO_0000004>
-        rdf:type     rdfs:Class , sh:NodeShape;
-        sh:property  <http://purl.obolibrary.org/obo/BFO_0000004-http___purl.obolibrary.org_obo_RO_0000085> , <http://purl.obolibrary.org/obo/BFO_0000004-http___purl.obolibrary.org_obo_RO_0000087> , <http://purl.obolibrary.org/obo/BFO_0000004-http___purl.obolibrary.org_obo_RO_0000091> , <http://purl.obolibrary.org/obo/BFO_0000004-http___purl.obolibrary.org_obo_RO_0001025> .
 
 <http://purl.obolibrary.org/obo/BFO_0000001>
         rdf:type     rdfs:Class , sh:NodeShape;
@@ -151,11 +145,7 @@ PREFIX xsd:         <http://www.w3.org/2001/XMLSchema#>
 
 <http://purl.obolibrary.org/obo/BFO_0000015>
         rdf:type     sh:NodeShape , rdfs:Class;
-        sh:property  <http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_RO_0000059> , <http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_BFO_0000055> , <http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_BFO_0000199> , <http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_BFO_0000066> .
-
-<http://purl.obolibrary.org/obo/BFO_0000017>
-        rdf:type     sh:NodeShape , rdfs:Class;
-        sh:property  <http://purl.obolibrary.org/obo/BFO_0000017-http___purl.obolibrary.org_obo_BFO_0000054> .
+        sh:property  <http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_RO_0000059> , <http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_RO_0002233> , <http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_BFO_0000055> , <http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_BFO_0000199> , <http://purl.obolibrary.org/obo/BFO_0000015-http___purl.obolibrary.org_obo_BFO_0000066> .
 
 <http://purl.obolibrary.org/obo/BFO_0000004-http___purl.obolibrary.org_obo_RO_0000091>
         rdf:type  sh:PropertyShape;
@@ -168,17 +158,222 @@ PREFIX xsd:         <http://www.w3.org/2001/XMLSchema#>
         sh:minCount             1;
         sh:path                 <http://purl.obolibrary.org/obo/IAO_0000136> .
 
+:BZK_0010131-http___purl.obolibrary.org_obo_RO_0002233
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  :BZK_0010011;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0002233> .
+
 <http://purl.obolibrary.org/obo/IAO_0000030-http___purl.obolibrary.org_obo_IAO_0000136>
         rdf:type                sh:PropertyShape;
         dash:hasValueWithClass  <http://purl.obolibrary.org/obo/BFO_0000001>;
         sh:minCount             1;
         sh:path                 <http://purl.obolibrary.org/obo/IAO_0000136> .
 
-:BZK_0000003-http___purl.obolibrary.org_obo_IAO_0000136
+:BZK_0000006-http___purl.obolibrary.org_obo_IAO_0000219
         rdf:type                sh:PropertyShape;
-        dash:hasValueWithClass  :BZK_0000002;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000001>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000219> .
+
+:BZK_0010133-http___purl.obolibrary.org_obo_RO_0002353
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  :BZK_0010131;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0002353> .
+
+<http://purl.obolibrary.org/obo/IAO_0020020-http___purl.obolibrary.org_obo_BFO_0000051>
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <http://purl.obolibrary.org/obo/IAO_0020000>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/BFO_0000051> .
+
+:BZK_0010200-http___purl.obolibrary.org_obo_RO_0002353
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  :BZK_0010131;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0002353> .
+
+<http://purl.obolibrary.org/obo/IAO_0000578-http___purl.obolibrary.org_obo_BFO_0000051>
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <http://purl.obolibrary.org/obo/IAO_0000577>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/BFO_0000051> .
+
+<http://purl.obolibrary.org/obo/BFO_0000004-http___purl.obolibrary.org_obo_BFO_0000050>
+        rdf:type  sh:PropertyShape;
+        sh:class  <http://purl.obolibrary.org/obo/BFO_0000004>;
+        sh:path   <http://purl.obolibrary.org/obo/BFO_0000050> .
+
+<http://purl.obolibrary.org/obo/IAO_0000577-http___purl.obolibrary.org_obo_BFO_0000050>
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <http://purl.obolibrary.org/obo/IAO_0000578>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/BFO_0000050> .
+
+:BZK_0010133-http___purl.obolibrary.org_obo_IAO_0000136
+        rdf:type     sh:PropertyShape;
+        sh:minCount  1;
+        sh:path      <http://purl.obolibrary.org/obo/IAO_0000136> .
+
+<http://purl.obolibrary.org/obo/IAO_0000422-http___purl.obolibrary.org_obo_IAO_0000136>
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
         sh:minCount             1;
         sh:path                 <http://purl.obolibrary.org/obo/IAO_0000136> .
+
+<http://purl.obolibrary.org/obo/IAO_0020016>
+        rdf:type     sh:NodeShape , rdfs:Class;
+        sh:property  <http://purl.obolibrary.org/obo/IAO_0020016-http___purl.obolibrary.org_obo_IAO_0000136> , <http://purl.obolibrary.org/obo/IAO_0020016-http___purl.obolibrary.org_obo_IAO_0000219> .
+
+<http://purl.obolibrary.org/obo/IAO_0020017-http___purl.obolibrary.org_obo_IAO_0000219>
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000001>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000219> .
+
+:BZK_0010128-http___purl.obolibrary.org_obo_IAO_0000136
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000136> .
+
+:BZK_0010000-http___purl.obolibrary.org_obo_RO_0000057
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  :BZK_0000002;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000002>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0000057> .
+
+<http://purl.obolibrary.org/obo/BFO_0000017-http___purl.obolibrary.org_obo_BFO_0000050>
+        rdf:type  sh:PropertyShape;
+        sh:class  <http://purl.obolibrary.org/obo/BFO_0000017>;
+        sh:path   <http://purl.obolibrary.org/obo/BFO_0000050> .
+
+:BZK_0010128-http___purl.obolibrary.org_obo_RO_0002353
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  :BZK_0010131;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0002353> .
+
+:BZK_0000006  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0000006-http___purl.obolibrary.org_obo_IAO_0000219 .
+
+:BZK_0010203-http___purl.obolibrary.org_obo_IAO_0000136
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000136> .
+
+<http://purl.obolibrary.org/obo/BFO_0000002-http___purl.obolibrary.org_obo_BFO_0000050>
+        rdf:type  sh:PropertyShape;
+        sh:class  <http://purl.obolibrary.org/obo/BFO_0000002>;
+        sh:path   <http://purl.obolibrary.org/obo/BFO_0000050> .
+
+:BZK_0000007  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0000007-http___purl.obolibrary.org_obo_IAO_0000219 .
+
+:BZK_0010201-http___purl.obolibrary.org_obo_RO_0002353
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  :BZK_0010131;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0002353> .
+
+:BZK_0000007-http___purl.obolibrary.org_obo_IAO_0000219
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000001>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000219> .
+
+:BZK_0000002  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0000002-http___purl.obolibrary.org_obo_RO_0000056 .
+
+<https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102-http___purl.obolibrary.org_obo_RO_0000087>
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229>;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000023>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0000087> .
+
+<http://purl.obolibrary.org/obo/IAO_0020015>
+        rdf:type     sh:NodeShape , rdfs:Class;
+        sh:property  <http://purl.obolibrary.org/obo/IAO_0020015-http___purl.obolibrary.org_obo_IAO_0000219> .
+
+<http://purl.obolibrary.org/obo/IAO_0000311-http___purl.obolibrary.org_obo_OBI_0000312>
+        rdf:type  sh:PropertyShape;
+        sh:class  <http://purl.obolibrary.org/obo/IAO_0000444>;
+        sh:path   <http://purl.obolibrary.org/obo/OBI_0000312> .
+
+:BZK_0010003-http___purl.obolibrary.org_obo_BFO_0000054
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  :BZK_0010000;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000015>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/BFO_0000054> .
+
+:BZK_0010009-http___purl.obolibrary.org_obo_RO_0000057
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000002>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0000057> .
+
+:BZK_0010002  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010002-http___purl.obolibrary.org_obo_BFO_0000054 .
+
+:BZK_0010003  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010003-http___purl.obolibrary.org_obo_BFO_0000054 .
+
+:BZK_0010008  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010008-http___purl.obolibrary.org_obo_RO_0000057 .
+
+:BZK_0010129  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010129-http___purl.obolibrary.org_obo_IAO_0000136 .
+
+:BZK_0010007  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010007-http___purl.obolibrary.org_obo_IAO_0000219 .
+
+:BZK_0010131  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010131-http___purl.obolibrary.org_obo_RO_0002233 .
+
+<https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004-http___purl.obolibrary.org_obo_IAO_0000235>
+        rdf:type  sh:PropertyShape;
+        sh:class  <http://purl.obolibrary.org/obo/IAO_0000030>;
+        sh:path   <http://purl.obolibrary.org/obo/IAO_0000235> .
+
+:BZK_0010135  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010135-http___purl.obolibrary.org_obo_BFO_0000054 .
+
+<http://purl.obolibrary.org/obo/IAO_0000422-http___purl.obolibrary.org_obo_RO_0002353>
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  :BZK_0010131;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0002353> .
+
+:BZK_0010200-http___purl.obolibrary.org_obo_IAO_0000136
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000136> .
+
+:BZK_0010201-http___purl.obolibrary.org_obo_IAO_0000136
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000136> .
+
+:BZK_0010011  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010011-http___purl.obolibrary.org_obo_IAO_0000136 .
+
+<http://purl.obolibrary.org/obo/IAO_0020015-http___purl.obolibrary.org_obo_IAO_0000219>
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000001>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000219> .
 
 :BZK_0010001-http___purl.obolibrary.org_obo_BFO_0000054
         rdf:type                sh:PropertyShape;
@@ -193,13 +388,22 @@ PREFIX xsd:         <http://www.w3.org/2001/XMLSchema#>
         sh:minCount             1;
         sh:path                 <http://purl.obolibrary.org/obo/IAO_0000136> .
 
-<http://purl.obolibrary.org/obo/IAO_0020016>
-        rdf:type     sh:NodeShape , rdfs:Class;
-        sh:property  <http://purl.obolibrary.org/obo/IAO_0020016-http___purl.obolibrary.org_obo_IAO_0000136> .
+<http://purl.obolibrary.org/obo/BFO_0000031-http___purl.obolibrary.org_obo_BFO_0000050>
+        rdf:type  sh:PropertyShape;
+        sh:class  <http://purl.obolibrary.org/obo/BFO_0000031>;
+        sh:path   <http://purl.obolibrary.org/obo/BFO_0000050> .
 
-<http://purl.obolibrary.org/obo/IAO_0020017>
-        rdf:type     sh:NodeShape , rdfs:Class;
-        sh:property  <http://purl.obolibrary.org/obo/IAO_0020017-http___purl.obolibrary.org_obo_IAO_0000136> .
+<http://purl.obolibrary.org/obo/IAO_0000030>
+        rdf:type     rdfs:Class , sh:NodeShape;
+        sh:property  <http://purl.obolibrary.org/obo/IAO_0000030-http___purl.obolibrary.org_obo_IAO_0000219> , <http://purl.obolibrary.org/obo/IAO_0000030-http___purl.obolibrary.org_obo_IAO_0000136> .
+
+:BZK_0010142-http___purl.obolibrary.org_obo_IAO_0000136
+        rdf:type     sh:PropertyShape;
+        sh:minCount  1;
+        sh:path      <http://purl.obolibrary.org/obo/IAO_0000136> .
+
+:BZK_0010000  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010000-http___purl.obolibrary.org_obo_RO_0000059 , :BZK_0010000-http___purl.obolibrary.org_obo_RO_0000057 .
 
 :BZK_0010000-http___purl.obolibrary.org_obo_RO_0000059
         rdf:type                sh:PropertyShape;
@@ -208,12 +412,10 @@ PREFIX xsd:         <http://www.w3.org/2001/XMLSchema#>
         sh:minCount             1;
         sh:path                 <http://purl.obolibrary.org/obo/RO_0000059> .
 
-:BZK_0010000-http___purl.obolibrary.org_obo_RO_0000057
-        rdf:type                sh:PropertyShape;
-        dash:hasValueWithClass  :BZK_0000002;
-        sh:class                <http://purl.obolibrary.org/obo/BFO_0000002>;
-        sh:minCount             1;
-        sh:path                 <http://purl.obolibrary.org/obo/RO_0000057> .
+<http://purl.obolibrary.org/obo/BFO_0000020-http___purl.obolibrary.org_obo_BFO_0000050>
+        rdf:type  sh:PropertyShape;
+        sh:class  <http://purl.obolibrary.org/obo/BFO_0000020>;
+        sh:path   <http://purl.obolibrary.org/obo/BFO_0000050> .
 
 :BZK_0010002-http___purl.obolibrary.org_obo_BFO_0000054
         rdf:type                sh:PropertyShape;
@@ -222,54 +424,150 @@ PREFIX xsd:         <http://www.w3.org/2001/XMLSchema#>
         sh:minCount             1;
         sh:path                 <http://purl.obolibrary.org/obo/BFO_0000054> .
 
-<https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>
-        rdf:type     sh:NodeShape , rdfs:Class;
-        sh:property  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004-http___purl.obolibrary.org_obo_IAO_0000235> .
-
-<https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102-http___purl.obolibrary.org_obo_RO_0000087>
-        rdf:type                sh:PropertyShape;
-        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000229>;
-        sh:class                <http://purl.obolibrary.org/obo/BFO_0000023>;
-        sh:minCount             1;
-        sh:path                 <http://purl.obolibrary.org/obo/RO_0000087> .
-
-<http://purl.obolibrary.org/obo/IAO_0000311-http___purl.obolibrary.org_obo_OBI_0000312>
+<http://purl.obolibrary.org/obo/BFO_0000019-http___purl.obolibrary.org_obo_BFO_0000050>
         rdf:type  sh:PropertyShape;
-        sh:class  <http://purl.obolibrary.org/obo/IAO_0000444>;
-        sh:path   <http://purl.obolibrary.org/obo/OBI_0000312> .
+        sh:class  <http://purl.obolibrary.org/obo/BFO_0000019>;
+        sh:path   <http://purl.obolibrary.org/obo/BFO_0000050> .
 
-:BZK_0010003-http___purl.obolibrary.org_obo_BFO_0000054
+<http://purl.obolibrary.org/obo/IAO_0020017>
+        rdf:type     sh:NodeShape , rdfs:Class;
+        sh:property  <http://purl.obolibrary.org/obo/IAO_0020017-http___purl.obolibrary.org_obo_IAO_0000136> , <http://purl.obolibrary.org/obo/IAO_0020017-http___purl.obolibrary.org_obo_IAO_0000219> .
+
+:BZK_0010203  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010203-http___purl.obolibrary.org_obo_RO_0002353 , :BZK_0010203-http___purl.obolibrary.org_obo_IAO_0000136 .
+
+:BZK_0010009  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010009-http___purl.obolibrary.org_obo_RO_0000057 .
+
+:BZK_0010142  rdf:type  sh:NodeShape , rdfs:Class;
+        sh:property  :BZK_0010142-http___purl.obolibrary.org_obo_IAO_0000136 , :BZK_0010142-http___purl.obolibrary.org_obo_RO_0002353 .
+
+<http://purl.obolibrary.org/obo/BFO_0000031>
+        rdf:type     rdfs:Class , sh:NodeShape;
+        sh:property  <http://purl.obolibrary.org/obo/BFO_0000031-http___purl.obolibrary.org_obo_RO_0000058> , <http://purl.obolibrary.org/obo/BFO_0000031-http___purl.obolibrary.org_obo_BFO_0000050> .
+
+:BZK_0000003-http___purl.obolibrary.org_obo_IAO_0000219
         rdf:type                sh:PropertyShape;
-        dash:hasValueWithClass  :BZK_0010000;
+        dash:hasValueWithClass  :BZK_0000002;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000001>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000219> .
+
+:BZK_0010135-http___purl.obolibrary.org_obo_BFO_0000054
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  :BZK_0010136;
         sh:class                <http://purl.obolibrary.org/obo/BFO_0000015>;
         sh:minCount             1;
         sh:path                 <http://purl.obolibrary.org/obo/BFO_0000054> .
 
-<http://purl.obolibrary.org/obo/IAO_0000030>
-        rdf:type     rdfs:Class , sh:NodeShape;
-        sh:property  <http://purl.obolibrary.org/obo/IAO_0000030-http___purl.obolibrary.org_obo_IAO_0000219> , <http://purl.obolibrary.org/obo/IAO_0000030-http___purl.obolibrary.org_obo_IAO_0000136> .
-
-:BZK_0010000  rdf:type  rdfs:Class , sh:NodeShape;
-        sh:property  :BZK_0010000-http___purl.obolibrary.org_obo_RO_0000057 , :BZK_0010000-http___purl.obolibrary.org_obo_RO_0000059 .
-
 :BZK_0010001  rdf:type  rdfs:Class , sh:NodeShape;
         sh:property  :BZK_0010001-http___purl.obolibrary.org_obo_BFO_0000054 .
 
-:BZK_0010002  rdf:type  rdfs:Class , sh:NodeShape;
-        sh:property  :BZK_0010002-http___purl.obolibrary.org_obo_BFO_0000054 .
+:BZK_0010128  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010128-http___purl.obolibrary.org_obo_IAO_0000136 , :BZK_0010128-http___purl.obolibrary.org_obo_RO_0002353 .
 
-:BZK_0010003  rdf:type  rdfs:Class , sh:NodeShape;
-        sh:property  :BZK_0010003-http___purl.obolibrary.org_obo_BFO_0000054 .
-
-:BZK_0010011  rdf:type  rdfs:Class , sh:NodeShape;
-        sh:property  :BZK_0010011-http___purl.obolibrary.org_obo_IAO_0000136 .
-
-<https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004-http___purl.obolibrary.org_obo_IAO_0000235>
+:BZK_0000002-http___purl.obolibrary.org_obo_RO_0000056
         rdf:type                sh:PropertyShape;
-        dash:hasValueWithClass  <http://purl.obolibrary.org/obo/IAO_0020017> , <http://purl.obolibrary.org/obo/IAO_0020016>;
-        sh:class                <http://purl.obolibrary.org/obo/IAO_0000030>;
+        dash:hasValueWithClass  :BZK_0010000;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000003>;
         sh:minCount             1;
-        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000235> .
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0000056> .
+
+:BZK_0010007-http___purl.obolibrary.org_obo_IAO_0000219
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000001>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000219> .
+
+<http://purl.obolibrary.org/obo/IAO_0020016-http___purl.obolibrary.org_obo_IAO_0000219>
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000001>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000219> .
+
+:BZK_0010008-http___purl.obolibrary.org_obo_RO_0000057
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:class                <http://purl.obolibrary.org/obo/BFO_0000002>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0000057> .
+
+<https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>
+        rdf:type     sh:NodeShape , rdfs:Class;
+        sh:property  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004-http___purl.obolibrary.org_obo_IAO_0000235> .
+
+<http://purl.obolibrary.org/obo/IAO_0020020>
+        rdf:type     rdfs:Class , sh:NodeShape;
+        sh:property  <http://purl.obolibrary.org/obo/IAO_0020020-http___purl.obolibrary.org_obo_BFO_0000051> .
+
+<http://purl.obolibrary.org/obo/BFO_0000003-http___purl.obolibrary.org_obo_BFO_0000050>
+        rdf:type  sh:PropertyShape;
+        sh:class  <http://purl.obolibrary.org/obo/BFO_0000003>;
+        sh:path   <http://purl.obolibrary.org/obo/BFO_0000050> .
+
+:BZK_0010133  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010133-http___purl.obolibrary.org_obo_RO_0002353 , :BZK_0010133-http___purl.obolibrary.org_obo_IAO_0000136 .
+
+:BZK_0010200  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010200-http___purl.obolibrary.org_obo_IAO_0000136 , :BZK_0010200-http___purl.obolibrary.org_obo_RO_0002353 .
+
+<http://purl.obolibrary.org/obo/BFO_0000003>
+        rdf:type     rdfs:Class , sh:NodeShape;
+        sh:property  <http://purl.obolibrary.org/obo/BFO_0000003-http___purl.obolibrary.org_obo_RO_0000057> , <http://purl.obolibrary.org/obo/BFO_0000003-http___purl.obolibrary.org_obo_BFO_0000063> , <http://purl.obolibrary.org/obo/BFO_0000003-http___purl.obolibrary.org_obo_BFO_0000062> , <http://purl.obolibrary.org/obo/BFO_0000003-http___purl.obolibrary.org_obo_BFO_0000050> .
+
+<http://purl.obolibrary.org/obo/BFO_0000002>
+        rdf:type     rdfs:Class , sh:NodeShape;
+        sh:property  <http://purl.obolibrary.org/obo/BFO_0000002-http___purl.obolibrary.org_obo_RO_0000056> , <http://purl.obolibrary.org/obo/BFO_0000002-http___purl.obolibrary.org_obo_RO_0002566> , <http://purl.obolibrary.org/obo/BFO_0000002-http___purl.obolibrary.org_obo_BFO_0000050> .
+
+<http://purl.obolibrary.org/obo/IAO_0000578>
+        rdf:type     sh:NodeShape , rdfs:Class;
+        sh:property  <http://purl.obolibrary.org/obo/IAO_0000578-http___purl.obolibrary.org_obo_BFO_0000051> .
+
+<http://purl.obolibrary.org/obo/BFO_0000004>
+        rdf:type     rdfs:Class , sh:NodeShape;
+        sh:property  <http://purl.obolibrary.org/obo/BFO_0000004-http___purl.obolibrary.org_obo_RO_0000085> , <http://purl.obolibrary.org/obo/BFO_0000004-http___purl.obolibrary.org_obo_RO_0000087> , <http://purl.obolibrary.org/obo/BFO_0000004-http___purl.obolibrary.org_obo_RO_0000091> , <http://purl.obolibrary.org/obo/BFO_0000004-http___purl.obolibrary.org_obo_RO_0001025> , <http://purl.obolibrary.org/obo/BFO_0000004-http___purl.obolibrary.org_obo_BFO_0000050> .
+
+<http://purl.obolibrary.org/obo/IAO_0000577>
+        rdf:type     sh:NodeShape , rdfs:Class;
+        sh:property  <http://purl.obolibrary.org/obo/IAO_0000577-http___purl.obolibrary.org_obo_BFO_0000050> .
+
+:BZK_0010142-http___purl.obolibrary.org_obo_RO_0002353
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  :BZK_0010131;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0002353> .
+
+<http://purl.obolibrary.org/obo/IAO_0000422>
+        rdf:type     rdfs:Class , sh:NodeShape;
+        sh:property  <http://purl.obolibrary.org/obo/IAO_0000422-http___purl.obolibrary.org_obo_IAO_0000136> , <http://purl.obolibrary.org/obo/IAO_0000422-http___purl.obolibrary.org_obo_RO_0002353> .
+
+:BZK_0000003  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0000003-http___purl.obolibrary.org_obo_IAO_0000219 .
+
+<http://purl.obolibrary.org/obo/BFO_0000020>
+        rdf:type     sh:NodeShape , rdfs:Class;
+        sh:property  <http://purl.obolibrary.org/obo/BFO_0000020-http___purl.obolibrary.org_obo_RO_0000059> , <http://purl.obolibrary.org/obo/BFO_0000020-http___purl.obolibrary.org_obo_BFO_0000050> .
+
+:BZK_0010129-http___purl.obolibrary.org_obo_IAO_0000136
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000004>;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/IAO_0000136> .
+
+:BZK_0010201  rdf:type  rdfs:Class , sh:NodeShape;
+        sh:property  :BZK_0010201-http___purl.obolibrary.org_obo_IAO_0000136 , :BZK_0010201-http___purl.obolibrary.org_obo_RO_0002353 .
+
+:BZK_0010203-http___purl.obolibrary.org_obo_RO_0002353
+        rdf:type                sh:PropertyShape;
+        dash:hasValueWithClass  :BZK_0010131;
+        sh:minCount             1;
+        sh:path                 <http://purl.obolibrary.org/obo/RO_0002353> .
+
+<http://purl.obolibrary.org/obo/BFO_0000017>
+        rdf:type     sh:NodeShape , rdfs:Class;
+        sh:property  <http://purl.obolibrary.org/obo/BFO_0000017-http___purl.obolibrary.org_obo_BFO_0000054> , <http://purl.obolibrary.org/obo/BFO_0000017-http___purl.obolibrary.org_obo_BFO_0000050> .
 
 <http://purl.obolibrary.org/obo/IAO_0020016-http___purl.obolibrary.org_obo_IAO_0000136>
         rdf:type                sh:PropertyShape;
@@ -277,17 +575,24 @@ PREFIX xsd:         <http://www.w3.org/2001/XMLSchema#>
         sh:minCount             1;
         sh:path                 <http://purl.obolibrary.org/obo/IAO_0000136> .
 
-:BZK_0000003  rdf:type  rdfs:Class , sh:NodeShape;
-        sh:property  :BZK_0000003-http___purl.obolibrary.org_obo_IAO_0000136 .
+<http://purl.obolibrary.org/obo/BFO_0000019>
+        rdf:type     sh:NodeShape , rdfs:Class;
+        sh:property  <http://purl.obolibrary.org/obo/BFO_0000019-http___purl.obolibrary.org_obo_BFO_0000050> .
 
-<http://purl.obolibrary.org/obo/IAO_0000311>
-        rdf:type            rdfs:Class , sh:NodeShape;
-        rdfs:subClassOf     [] ;
-        owl:intersectionOf  [] ;
-        sh:property         <http://purl.obolibrary.org/obo/IAO_0000311-http___purl.obolibrary.org_obo_OBI_0000312> .
+:BZK_0023012  rdfs:subClassOf  [] ;
+        owl:intersectionOf  []  .
+
+:BZK_0023010  rdfs:subClassOf  [] ;
+        owl:intersectionOf  []  .
 
 <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102>
         rdf:type            rdfs:Class , sh:NodeShape;
         rdfs:subClassOf     [] ;
         owl:intersectionOf  [] ;
         sh:property         <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000102-http___purl.obolibrary.org_obo_RO_0000087> .
+
+<http://purl.obolibrary.org/obo/IAO_0000311>
+        rdf:type            rdfs:Class , sh:NodeShape;
+        rdfs:subClassOf     [] ;
+        owl:intersectionOf  [] ;
+        sh:property         <http://purl.obolibrary.org/obo/IAO_0000311-http___purl.obolibrary.org_obo_OBI_0000312> .

@@ -101,6 +101,9 @@ prefix = """
 @prefix has_part: <http://purl.obolibrary.org/obo/BFO_0000051> . 
 @prefix causally_influences: <http://purl.obolibrary.org/obo/RO_0002566> .
 @prefix located_in: <http://purl.obolibrary.org/obo/RO_0001025> .
+@prefix data_extraction: <https://bzk.fiz-karlsruhe.de/ontology/BZK_0010131> .
+@prefix has_input: <http://purl.obolibrary.org/obo/RO_0002233> .
+@prefix output_of: <http://purl.obolibrary.org/obo/RO_0002353> .
 
 ## we need these assertions, otherwise Protege/Owlapi inferring them as annotation properties
 has_role: a owl:ObjectProperty .
@@ -118,6 +121,8 @@ causally_influenced_by: a owl:ObjectProperty .
 causally_influences: a owl:ObjectProperty .
 occurs_in: a owl:ObjectProperty .
 has_part: a owl:ObjectProperty .
+has_input: a owl:ObjectProperty .
+output_of: a owl:ObjectProperty .
 
 has_value: a owl:DatatypeProperty .
 """
@@ -238,6 +243,7 @@ with open('bzkopen-2026-04-17/bzkopen_raw_validation.csv', newline='') as csvfil
 			bzknum = row[2]
 			bzknumiri = niri()
 			split_row_cases[split_row]["bzkcardiri"]=bzknumiri+"_card"
+			split_row_cases[split_row]["bzkiri"]=bzknumiri
 
 			#  we always have a bzk card; also if there is no bzk number (probably the number was not readable)
 			print (bzk_card_tmplt.replace("BZKIRI", bzknumiri).replace("CASEIRI", caseIRI))
@@ -374,6 +380,13 @@ address_tmplt="""
 <PLACE> has_label: "ADDRLABEL" .
 """
 
+# every address was extracted from the digitised card (one extraction process per card)
+address_extraction_tmplt="""
+<BZKIRI_extraction> a data_extraction: .
+<BZKIRI_extraction> has_input: <BZKIRI_digicard> .
+<ADDRESS> output_of: <BZKIRI_extraction> .
+"""
+
 unit_tmplt="""
 #<UNIT> a unit_number: .
 #<UNIT> has_value: "NUMBER" .
@@ -450,6 +463,8 @@ with open('bzkopen-2026-04-17/bzkopen_addresses_validation.csv', newline='') as 
 				addressRDF = address_tmplt.replace("ADDRESS", iri).replace("ADDRLABEL", address).replace("PLACE", placeIRI).replace("CARD", cardiri)
 				addressIri = iri
 				print (addressRDF)
+				# use row[0]: split_row still holds the previous row here
+				print (address_extraction_tmplt.replace("BZKIRI", split_row_cases[row[0]]["bzkiri"]).replace("ADDRESS", iri))
 				
 			unit=row[3]
 			if unit:
