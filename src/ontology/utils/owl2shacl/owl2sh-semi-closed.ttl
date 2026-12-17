@@ -165,6 +165,8 @@ owl2sh-semi-closed:CreateNodeShapesAndPropertyShapesFromRestrictions
       }
       WHERE {
         $this rdfs:subClassOf/owl:onProperty ?property .
+        # skip inverse properties: they would produce an invalid empty sh:path
+        FILTER (isIRI(?property)) .
 
         BIND (owl2sh-semi-closed:getPropertyShape(?property, $this) AS ?propertyShape) .
       }
@@ -701,6 +703,15 @@ owl2sh-semi-closed:owlSomeValuesFrom2shMinCount1
         ?restriction a owl:Restriction .
         ?restriction owl:someValuesFrom ?someValuesFrom .
         ?restriction owl:onProperty ?property .
+        # Optional in the data: the mapping creates no node when the source field is empty.
+        # given name, family name, birth process boundary, death process boundary
+        FILTER (!(?someValuesFrom IN (
+          <http://purl.obolibrary.org/obo/IAO_0020016>,
+          <http://purl.obolibrary.org/obo/IAO_0020017>,
+          <https://bzk.fiz-karlsruhe.de/ontology/BZK_0010008>,
+          <https://bzk.fiz-karlsruhe.de/ontology/BZK_0010009>
+        ))) .
+        FILTER (isIRI(?property)) .
         BIND (owl2sh-semi-closed:getPropertyShape(?property, $this) AS ?propertyShape) .
       }
 """ ;
@@ -816,6 +827,15 @@ owl2sh-semi-closed:owlSomeValuesFromIRI2dashHasValueWithClass
         FILTER (isIRI(?someValuesFrom))
         FILTER (!(?someValuesFrom IN (xsd:boolean, xsd:string, xsd:date, xsd:dateTime, xsd:integer,xsd:integer, xsd:float, xsd:double, xsd:duration, xsd:anyURI))) .
         FILTER NOT EXISTS { ?property rdfs:range ?someValuesFrom } .
+        # Optional in the data: the mapping creates no node when the source field is empty.
+        # given name, family name, birth process boundary, death process boundary
+        FILTER (!(?someValuesFrom IN (
+          <http://purl.obolibrary.org/obo/IAO_0020016>,
+          <http://purl.obolibrary.org/obo/IAO_0020017>,
+          <https://bzk.fiz-karlsruhe.de/ontology/BZK_0010008>,
+          <https://bzk.fiz-karlsruhe.de/ontology/BZK_0010009>
+        ))) .
+        FILTER (isIRI(?property)) .
         BIND (owl2sh-semi-closed:getPropertyShape(?property, $this) AS ?propertyShape) .
       }
 """ ;
